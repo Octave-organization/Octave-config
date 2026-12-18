@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "minSupportedVersionCode": 1,
-  "latestVersionCode": 1,
-  "latestVersionName": "1.0.0",
-  "forcedVersionCodes": [],
+  "minSupportedVersionCode": 10008000,
+  "latestVersionCode": 10008040,
+  "latestVersionName": "0.8.4",
+  "forcedVersionCodes": [10008030],
   "snoozeHours": 24,
   "updateUrl": "https://cafebazaar.ir/app/ir.octave.app",
   "optionalUpdate": {
