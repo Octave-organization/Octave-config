@@ -4,7 +4,7 @@
   "minSupportedVersionCode": 10008000,
   "latestVersionCode": 10008040,
   "latestVersionName": "0.8.4",
-  "forcedVersionCodes": [10008030,10008020],
+  "forcedVersionCodes": [10008030],
   "snoozeHours": 24,
   "storeUrls": {
     "bazaar": "https://cafebazaar.ir/app/ir.octave.app",
