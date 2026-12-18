@@ -7,10 +7,10 @@
   "forcedVersionCodes": [10008030],
   "snoozeHours": 24,
   "storeUrls": {
-    "bazaar": "https://cafebazaar.ir/app/ir.octave.app"
-    "myket": "https://myket.ir/app/ir.octave.app"
-    "play": "https://play.google.com/store/apps/details?id=ir.octave.app"
-    "default": "https://cafebazaar.ir/app/ir.octave.app",
+    "bazaar": "https://cafebazaar.ir/app/ir.octave.app",
+    "myket": "https://myket.ir/app/ir.octave.app",
+    "play": "https://play.google.com/store/apps/details?id=ir.octave.app",
+    "default": "https://cafebazaar.ir/app/ir.octave.app"
   },
   "optionalUpdate": {
     "en": {
