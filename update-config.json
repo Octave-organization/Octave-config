@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "minSupportedVersionCode": 1,
+  "latestVersionCode": 1,
+  "latestVersionName": "1.0.0",
+  "forcedVersionCodes": [],
+  "snoozeHours": 24,
+  "updateUrl": "https://cafebazaar.ir/app/ir.octave.app",
+  "optionalUpdate": {
+    "en": {
+      "title": "New version of Octave is available",
+      "message": "Update to the latest version for improvements and bug fixes.",
+      "changelogTitle": "What's new",
+      "changelog": [
+        "Improved sheet music scanning accuracy",
+        "Faster playback engine and smoother metronome"
+      ],
+      "updateButton": "Update",
+      "laterButton": "Later"
+    },
+    "fa": {
+      "title": "نسخه جدید Octave منتشر شد",
+      "message": "برای دریافت بهبودها و رفع خطاها، برنامه را به‌روزرسانی کنید.",
+      "changelogTitle": "تغییرات این نسخه",
+      "changelog": [
+        "بهبود دقت اسکن نت‌های موسیقی",
+        "افزایش سرعت موتور پخش و روان‌تر شدن مترونوم"
+      ],
+      "updateButton": "به‌روزرسانی",
+      "laterButton": "بعداً"
+    }
+  },
+  "forceUpdate": {
+    "en": {
+      "title": "Update required",
+      "message": "This version of Octave is no longer supported. Please update to continue using the app.",
+      "updateButton": "Update"
+    },
+    "fa": {
+      "title": "به‌روزرسانی اجباری",
+      "message": "این نسخه از Octave دیگر پشتیبانی نمی‌شود. برای ادامه استفاده از برنامه، لطفاً آن را به‌روزرسانی کنید.",
+      "updateButton": "به‌روزرسانی"
+    }
+  }
+}
